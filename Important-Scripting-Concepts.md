@@ -1,3 +1,7 @@
+# Important Scripting Concepts
+
+There are a few important things that you should know about the Flexiript scripting language in general before we go on.
+
 ## Script is Global
 
 The scripting engine is global to the runtime environment. That means that all of your events will “know” about other variables and functions declared elsewhere in the product. For example, if you assign `myvar = 10;` in the project’s On Startup event, `myvar` will still equal 10 when the next event is triggered. There are ways around this global nature (see [Variable Scope]()), but it is generally true of the scripting engine.
@@ -83,6 +87,7 @@ MyVar = a;
 ```
 a = 10;
 MyVar = a;
+
 ```
 
 However, we recommend that you end all statements with a semi-colon (as in scripts 2 and 3 above).
